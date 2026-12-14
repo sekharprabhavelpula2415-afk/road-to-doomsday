@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 349 60">
+  <defs>
+    <path id="letters" fill-rule="evenodd" d="M277,7L275,13L275,16L273,20L272,27L270,31L269,38L267,42L266,49L264,53L266,52L277,52L278,51L281,37L285,25L288,25L298,44L301,40L302,40L320,23L323,24L323,27L321,31L320,38L315,53L317,52L328,52L329,51L329,48L330,47L330,44L331,43L331,40L332,39L332,36L335,28L335,25L336,24L336,21L337,20L337,17L338,16L338,13L340,7L323,7L306,24L303,24L302,23L295,7ZM189,13L188,19L185,27L185,30L180,45L180,47L187,53L188,52L220,52L223,50L226,50L228,47L232,45L232,42L234,38L234,35L236,31L237,24L240,16L240,12L233,7L222,7L221,8L218,7L199,7L197,9ZM202,15L225,15L226,16L226,19L221,34L220,41L218,44L195,44L194,43L196,32L198,28L200,18ZM102,14L102,17L100,21L100,24L97,32L96,39L93,47L100,53L117,53L118,52L121,52L122,53L133,53L134,51L139,49L143,46L145,46L146,40L148,36L148,33L150,29L150,26L152,22L153,15L154,13L147,7L113,7ZM115,16L138,16L139,17L139,21L137,25L133,42L131,44L108,44L107,43L108,37L110,33L110,30L112,26L112,23ZM19,7L17,11L16,18L14,22L13,29L11,33L11,36L9,40L9,43L7,47L6,53L8,52L34,52L35,53L46,53L49,52L50,50L55,49L59,46L60,39L62,35L62,32L64,28L64,25L68,13L60,7ZM29,16L52,16L53,17L53,20L51,24L48,38L45,44L22,44L21,43L24,29L25,28L25,25L27,21L27,18Z"/>
+    <linearGradient id="stone" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#141a16"/>
+      <stop offset=".47" stop-color="#2d3830"/>
+      <stop offset=".52" stop-color="#141a16"/>
+      <stop offset="1" stop-color="#2d3830"/>
+    </linearGradient>
+    <filter id="bevel" x="-.07" y="-.14" width="1.14" height="1.28">
+      <feOffset in="SourceAlpha" dx="-.7" dy="-1.2" result="up"/>
+      <feComposite in="SourceAlpha" in2="up" operator="out" result="lowerEdge"/>
+      <feFlood flood-color="#7d8c81" flood-opacity=".72"/>
+      <feComposite in2="lowerEdge" operator="in"/>
+    </filter>
+  </defs>
+  <use href="#letters" transform="translate(0 1.8)" fill="#090c0a" stroke="#0b0e0c" stroke-width="2.4"/>
+  <use href="#letters" fill="url(#stone)"/>
+  <use href="#letters" filter="url(#bevel)" fill="white"/>
+</svg>

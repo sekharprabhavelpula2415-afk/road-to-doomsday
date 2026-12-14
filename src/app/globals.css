@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+body { margin: 0; background: #0b0e0a; font-family: Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+.skip { position: fixed; z-index: 100; top: .5rem; left: .5rem; transform: translateY(-200%); padding: .6rem 1rem; background: #fff; color: #111; }
+.skip:focus { transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
